@@ -1,0 +1,168 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   GOOGLE FONTS
+   ============================================ */
+@import url('https://fonts.googleapis.com/css2?family=Alex+Brush&family=Great+Vibes&family=Pinyon+Script&family=Bodoni+Moda:ital,opsz,wght@0,6..96,300;0,6..96,400;0,6..96,500;1,6..96,400&family=Italiana&family=Cinzel:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@200;300;400;500;600&family=Poppins:wght@300;400;500&family=Amiri:ital,wght@0,400;0,700;1,400&display=swap');
+
+/* ============================================
+   DEEP BURGUNDY & CHAMPAGNE GOLD THEME
+   ============================================ */
+:root {
+  --background: #23050B;
+  --card: rgba(34, 6, 12, 0.68);
+  --secondary: #330912;
+  --heading: #FAF5EE;
+  --text: #EADFD7;
+  --border: rgba(212, 175, 106, 0.35);
+  --accent: #D4AF6A;
+  --font-couple: 'Bodoni Moda', 'Playfair Display', 'Italiana', serif;
+  --font-script: 'Great Vibes', 'Alex Brush', 'Pinyon Script', cursive;
+  --font-heading: 'Cormorant Garamond', 'Playfair Display', Georgia, serif;
+  --font-body: 'Montserrat', 'Poppins', sans-serif;
+  --font-arabic: 'Amiri', serif;
+}
+
+/* ============================================
+   LOCAL CONERIA SCRIPT FONT
+   ============================================ */
+@font-face {
+  font-family: 'Coneria Script';
+  src: url('/fonts/coneria-script.woff2') format('woff2'),
+    url('/fonts/coneria-script.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ============================================
+   FONT UTILITIES
+   ============================================ */
+.font-coneria {
+  font-family: 'Coneria Script', 'Great Vibes', cursive;
+}
+
+.font-couple {
+  font-family: var(--font-couple);
+}
+
+.font-script {
+  font-family: var(--font-script);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-arabic {
+  font-family: var(--font-arabic);
+  direction: rtl;
+}
+
+/* ============================================
+   BASE RESET
+   ============================================ */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text);
+  font-family: var(--font-body);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   FIXED VELVET PETAL BACKGROUND
+   ============================================ */
+.petal-bg-fixed {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  background-image: url('/images/bg-petals.jpg');
+  background-size: cover;
+  background-position: center center;
+  background-repeat: no-repeat;
+  pointer-events: none;
+}
+
+.petal-bg-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at 50% 45%,
+      rgba(24, 3, 8, 0.42) 0%,
+      rgba(20, 2, 7, 0.62) 60%,
+      rgba(12, 1, 4, 0.78) 100%);
+  pointer-events: none;
+}
+
+/* ============================================
+   GLASSMORPHIC LUXURY CARDS
+   ============================================ */
+.burgundy-glass-card {
+  background: rgba(34, 6, 12, 0.62);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(212, 175, 106, 0.32);
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.35);
+}
+
+/* ============================================
+   SCROLLBAR
+   ============================================ */
+::-webkit-scrollbar {
+  width: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1A0308;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(212, 175, 106, 0.4);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--accent);
+}
+
+/* ============================================
+   INTRO / OPENING SCREEN
+   ============================================ */
+.intro-fullscreen-container {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #1E0409;
+  overflow: hidden;
+}
+
+::selection {
+  background: rgba(212, 175, 106, 0.3);
+  color: #FAF5EE;
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--accent);
+  outline-offset: 2px;
+}
