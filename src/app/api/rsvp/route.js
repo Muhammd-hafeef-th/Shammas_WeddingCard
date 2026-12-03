@@ -1,7 +1,11 @@
 import { NextResponse } from 'next/server';
 import { getRsvps, createRsvp, deleteRsvp } from '@/lib/storage';
+import { isAdminRequest } from '@/lib/adminAuth';
 
-export async function GET() {
+export async function GET(request) {
+  if (!isAdminRequest(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
   try {
     const rsvps = await getRsvps();
     return NextResponse.json(rsvps, { status: 200 });
@@ -34,6 +38,9 @@ export async function POST(request) {
 }
 
 export async function DELETE(request) {
+  if (!isAdminRequest(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get('id');

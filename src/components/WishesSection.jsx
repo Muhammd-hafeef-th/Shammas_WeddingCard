@@ -212,7 +212,7 @@ export default function WishesSection({ data }) {
             </p>
           </div>
         ) : safeWishes.length === 0 ? (
-          <div className="text-center py-12 px-6 max-w-md mx-auto burgundy-glass-card rounded-3xl">
+          <div className="text-center py-12 px-6 max-w-md mx-auto border border-[#D4AF6A]/35 rounded-3xl">
             <div className="w-12 h-12 rounded-full border border-[#D4AF6A]/40 bg-[#1A0308]/50 flex items-center justify-center mx-auto mb-4 text-[#D4AF6A]">
               <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5">
                 <path
@@ -247,7 +247,7 @@ export default function WishesSection({ data }) {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true, margin: '-20px' }}
                 transition={{ duration: 0.6, delay: (index % 6) * 0.08 }}
-                className="burgundy-glass-card rounded-2xl p-6 sm:p-7 flex flex-col justify-between text-center hover:border-[#D4AF6A]/65 transition-colors duration-300"
+                className="border border-[#D4AF6A]/35 rounded-2xl p-6 sm:p-7 flex flex-col justify-between text-center hover:border-[#D4AF6A]/70 transition-colors duration-300"
               >
                 <div>
                   <span className="font-heading text-3xl sm:text-4xl text-[#D4AF6A]/70 leading-none select-none block -mb-1">

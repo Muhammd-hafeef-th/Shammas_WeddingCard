@@ -29,6 +29,23 @@
    LOCAL CONERIA SCRIPT FONT
    ============================================ */
 @font-face {
+  font-family: 'Purgatory';
+  src: url('/fonts/purgatory.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Zaslia';
+  src: url('/fonts/zaslia.woff2') format('woff2'),
+       url('/fonts/zaslia.woff') format('woff');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
   font-family: 'Coneria Script';
   src: url('/fonts/coneria-script.woff2') format('woff2'),
     url('/fonts/coneria-script.woff') format('woff');
@@ -44,6 +61,18 @@
   font-family: 'Coneria Script', 'Great Vibes', cursive;
 }
 
+.font-purgatory {
+  font-family: 'Purgatory', 'Great Vibes', cursive;
+}
+.font-zaslia {
+  font-family: 'Zaslia', 'Playfair Display', serif;
+}
+.font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+.font-marcellus {
+  font-family: 'Marcellus', 'Playfair Display', serif;
+}
 .font-couple {
   font-family: var(--font-couple);
 }

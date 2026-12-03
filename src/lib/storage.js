@@ -37,14 +37,21 @@ if (!cached) {
 
 async function connectMongoIfConfigured() {
   const uri = process.env.MONGODB_URI;
-  if (!uri) return false;
+  if (!uri || uri.includes('<db_password>') || uri.includes('<password>')) {
+    return false;
+  }
 
   if (cached.conn) return true;
   if (!cached.promise) {
     cached.promise = mongoose.connect(uri, { bufferCommands: false });
   }
-  cached.conn = await cached.promise;
-  return true;
+  try {
+    cached.conn = await cached.promise;
+    return true;
+  } catch (err) {
+    cached.promise = null;
+    throw err;
+  }
 }
 
 const rsvpSchema = new mongoose.Schema(

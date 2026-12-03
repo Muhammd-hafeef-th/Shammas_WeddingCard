@@ -18,8 +18,8 @@ const weddingData = {
   venue: {
     title: "Groom's Venue",
     subtitle: 'Day One · Saturday, Jan 9, 2027',
-    name: "Shammas's Residence & Venue",
-    address: 'Hosted by Shamsudheen CV & Haneefath K',
+    name: "Groom's Residence",
+    address: 'Iriveri, Chakkarakkal',
     date: 'Saturday, 09 January 2027',
     time: 'Wedding Celebrations',
     googleMapLink: 'https://maps.app.goo.gl/rmLL8QdRZGZ5P27A7',
@@ -27,8 +27,8 @@ const weddingData = {
   reception: {
     title: "Bride's Venue",
     subtitle: 'Day Two · Sunday, Jan 10, 2027',
-    venue: "Nafiya Fidha's Residence & Venue",
-    address: 'Hosted by Naseer KP & Safiyath UV',
+    venue: "Bride's Residence",
+    address: 'Iriveri, Chakkarakkal',
     displayDate: 'Sunday, 10 January 2027',
     time: 'Wedding Reception',
     googleMapLink: 'https://maps.app.goo.gl/AQNT3Gci6GFrvp8V7',

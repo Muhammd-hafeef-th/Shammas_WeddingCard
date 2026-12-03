@@ -2,6 +2,126 @@
 
 import { motion } from 'framer-motion';
 
+function BotanicalCorner({ className = '' }) {
+  return (
+    <svg
+      viewBox="0 0 220 220"
+      fill="none"
+      xmlns="http://www.w3.org/2000/svg"
+      className={className}
+      aria-hidden="true"
+    >
+      {/* Main sweeping stem */}
+      <path
+        d="M214 6C176 22 144 48 118 82C98 108 82 138 72 174"
+        stroke="#D4AF6A"
+        strokeWidth="1.05"
+        strokeLinecap="round"
+        strokeOpacity="0.65"
+      />
+      {/* Secondary upper branch */}
+      <path
+        d="M178 24C152 20 124 26 98 42"
+        stroke="#D4AF6A"
+        strokeWidth="0.9"
+        strokeLinecap="round"
+        strokeOpacity="0.5"
+      />
+      {/* Secondary side branch */}
+      <path
+        d="M142 56C158 76 170 100 174 128"
+        stroke="#D4AF6A"
+        strokeWidth="0.9"
+        strokeLinecap="round"
+        strokeOpacity="0.5"
+      />
+
+      {/* Delicate leaves along main stem */}
+      <path
+        d="M196 14C186 2 170 4 166 16C178 20 188 18 196 14Z"
+        fill="#D4AF6A"
+        fillOpacity="0.14"
+        stroke="#D4AF6A"
+        strokeWidth="0.9"
+        strokeOpacity="0.6"
+      />
+      <path
+        d="M162 38C148 30 136 38 136 52C148 52 158 46 162 38Z"
+        fill="#D4AF6A"
+        fillOpacity="0.14"
+        stroke="#D4AF6A"
+        strokeWidth="0.9"
+        strokeOpacity="0.6"
+      />
+      <path
+        d="M150 48C164 46 174 56 172 68C160 66 152 58 150 48Z"
+        fill="#D4AF6A"
+        fillOpacity="0.12"
+        stroke="#D4AF6A"
+        strokeWidth="0.85"
+        strokeOpacity="0.55"
+      />
+      <path
+        d="M126 72C112 68 102 78 104 92C116 90 124 82 126 72Z"
+        fill="#D4AF6A"
+        fillOpacity="0.14"
+        stroke="#D4AF6A"
+        strokeWidth="0.9"
+        strokeOpacity="0.6"
+      />
+      <path
+        d="M116 86C130 88 138 100 132 112C122 108 116 98 116 86Z"
+        fill="#D4AF6A"
+        fillOpacity="0.12"
+        stroke="#D4AF6A"
+        strokeWidth="0.85"
+        strokeOpacity="0.55"
+      />
+      <path
+        d="M96 116C82 114 74 126 78 138C90 134 96 126 96 116Z"
+        fill="#D4AF6A"
+        fillOpacity="0.14"
+        stroke="#D4AF6A"
+        strokeWidth="0.85"
+        strokeOpacity="0.55"
+      />
+      <path
+        d="M86 138C98 142 102 154 96 164C86 158 84 148 86 138Z"
+        fill="#D4AF6A"
+        fillOpacity="0.12"
+        stroke="#D4AF6A"
+        strokeWidth="0.8"
+        strokeOpacity="0.5"
+      />
+
+      {/* Leaves on upper & side branches */}
+      <path
+        d="M132 28C124 16 110 18 108 30C118 32 126 30 132 28Z"
+        fill="#D4AF6A"
+        fillOpacity="0.12"
+        stroke="#D4AF6A"
+        strokeWidth="0.85"
+        strokeOpacity="0.5"
+      />
+      <path
+        d="M162 84C174 80 184 88 182 100C172 98 164 92 162 84Z"
+        fill="#D4AF6A"
+        fillOpacity="0.12"
+        stroke="#D4AF6A"
+        strokeWidth="0.85"
+        strokeOpacity="0.5"
+      />
+
+      {/* Tiny botanical buds & accents */}
+      <circle cx="94" cy="44" r="2.2" fill="#D4AF6A" fillOpacity="0.55" />
+      <circle cx="71" cy="178" r="2.2" fill="#D4AF6A" fillOpacity="0.55" />
+      <circle cx="174" cy="132" r="2" fill="#D4AF6A" fillOpacity="0.5" />
+      <circle cx="110" cy="56" r="1.4" fill="#D4AF6A" fillOpacity="0.45" />
+      <circle cx="152" cy="108" r="1.4" fill="#D4AF6A" fillOpacity="0.45" />
+    </svg>
+  );
+}
+
 export default function HeroSection({ data }) {
   const groomName = data?.groom?.fullName || 'Shammas';
   const brideName = data?.bride?.fullName || 'Nafiya Fidha';
@@ -11,6 +131,25 @@ export default function HeroSection({ data }) {
       id="hero"
       className="relative min-h-[100dvh] lg:h-[100dvh] lg:max-h-[100dvh] flex flex-col items-center justify-center px-4 sm:px-6 pt-14 pb-8 sm:py-10 overflow-hidden select-none"
     >
+      {/* Top-Right Botanical Corner Ornament */}
+      <motion.div
+        className="absolute top-12 sm:top-14 right-0 w-32 sm:w-44 md:w-52 lg:w-60 pointer-events-none z-[5]"
+        initial={{ opacity: 0, x: 16, y: -12 }}
+        animate={{ opacity: 1, x: 0, y: 0 }}
+        transition={{ duration: 1.2, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <BotanicalCorner className="w-full h-auto" />
+      </motion.div>
+
+      {/* Bottom-Left Botanical Corner Ornament */}
+      <motion.div
+        className="absolute bottom-0 left-0 w-32 sm:w-44 md:w-52 lg:w-60 pointer-events-none z-[5]"
+        initial={{ opacity: 0, x: -16, y: 12 }}
+        animate={{ opacity: 1, x: 0, y: 0 }}
+        transition={{ duration: 1.2, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+      >
+        <BotanicalCorner className="w-full h-auto rotate-180" />
+      </motion.div>
       {/* Centered Main Invitation Content */}
       <motion.div
         className="relative z-10 w-full max-w-xl md:max-w-2xl mx-auto flex flex-col items-center text-center"
@@ -41,7 +180,7 @@ export default function HeroSection({ data }) {
 
         {/* 3. Groom Name */}
         <motion.h1
-          className="font-coneria text-[#FAF5EE] text-4xl sm:text-5xl md:text-[3.35rem] font-normal leading-tight tracking-[0.02em] py-0.5 drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
+          className="font-script text-[#FAF5EE] text-5xl sm:text-6xl md:text-[4rem] font-normal leading-tight tracking-wide py-0.5 drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.45, duration: 0.9 }}
@@ -61,7 +200,7 @@ export default function HeroSection({ data }) {
 
         {/* 5. Bride Name */}
         <motion.h2
-          className="font-coneria text-[#FAF5EE] text-4xl sm:text-5xl md:text-[3.35rem] font-normal leading-tight tracking-[0.02em] py-0.5 drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
+          className="font-script text-[#FAF5EE] text-5xl sm:text-6xl md:text-[4rem] font-normal leading-tight tracking-wide py-0.5 drop-shadow-[0_4px_16px_rgba(0,0,0,0.45)]"
           initial={{ opacity: 0, y: 10 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ delay: 0.75, duration: 0.9 }}

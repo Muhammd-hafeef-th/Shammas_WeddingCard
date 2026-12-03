@@ -18,14 +18,23 @@ export default function AdminPage() {
   const [loadingData, setLoadingData] = useState(false);
 
   useEffect(() => {
-    try {
-      if (localStorage.getItem('wedding_admin_auth') === 'true') {
-        setIsAuthenticated(true);
+    let active = true;
+    (async () => {
+      try {
+        const res = await fetch('/api/admin/session', { cache: 'no-store' });
+        if (active && res.ok) {
+          const data = await res.json();
+          setIsAuthenticated(Boolean(data?.authenticated));
+        }
+      } catch {
+        // ignore
+      } finally {
+        if (active) setCheckingAuth(false);
       }
-    } catch {
-      // ignore
-    }
-    setCheckingAuth(false);
+    })();
+    return () => {
+      active = false;
+    };
   }, []);
 
   useEffect(() => {
@@ -67,11 +76,6 @@ export default function AdminPage() {
       const data = await res.json();
       if (res.ok && data.success) {
         setIsAuthenticated(true);
-        try {
-          localStorage.setItem('wedding_admin_auth', 'true');
-        } catch {
-          // ignore
-        }
       } else {
         setLoginError(data.error || 'Invalid credentials');
       }
@@ -82,11 +86,12 @@ export default function AdminPage() {
     }
   };
 
-  const handleLogout = () => {
+  const handleLogout = async () => {
     setIsAuthenticated(false);
+    setRsvps([]);
+    setWishes([]);
     try {
-      localStorage.removeItem('wedding_admin_auth');
-      document.cookie = 'admin_token=; path=/; max-age=0';
+      await fetch('/api/admin/logout', { method: 'POST' });
     } catch {
       // ignore
     }
@@ -144,7 +149,7 @@ export default function AdminPage() {
                     required
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="adminwedding@gmail.com"
+                    placeholder="shammas@gmail.com"
                     className="w-full px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 text-sm text-[#FAF5EE] outline-none focus:border-[#D4AF6A]"
                   />
                 </div>

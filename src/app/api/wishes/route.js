@@ -1,5 +1,6 @@
 import { NextResponse } from 'next/server';
 import { getWishes, createWish, deleteWish } from '@/lib/storage';
+import { isAdminRequest } from '@/lib/adminAuth';
 
 export async function GET() {
   try {
@@ -32,6 +33,9 @@ export async function POST(request) {
 }
 
 export async function DELETE(request) {
+  if (!isAdminRequest(request)) {
+    return NextResponse.json({ error: 'Unauthorized' }, { status: 401 });
+  }
   try {
     const { searchParams } = new URL(request.url);
     const id = searchParams.get('id');
