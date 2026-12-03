@@ -148,7 +148,7 @@ export default function WishesSection({ data }) {
                       placeholder="e.g. Anwar & Family"
                       value={form.guestName}
                       onChange={(e) => setForm({ ...form, guestName: e.target.value })}
-                      className="w-full text-center px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 focus:bg-[#1A0308] focus:border-[#D4AF6A] focus:outline-none font-body text-xs text-[#FAF5EE] placeholder-[#EADFD7]/35 transition-all"
+                      className="w-full text-center px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 focus:bg-[#1A0308] focus:border-[#D4AF6A] focus:outline-none font-body text-base sm:text-xs text-[#FAF5EE] placeholder-[#EADFD7]/35 transition-all"
                     />
                   </div>
 
@@ -162,7 +162,7 @@ export default function WishesSection({ data }) {
                       placeholder={`Write your prayer or heartfelt wish for ${groom} & ${bride}...`}
                       value={form.message}
                       onChange={(e) => setForm({ ...form, message: e.target.value })}
-                      className="w-full text-center px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 focus:bg-[#1A0308] focus:border-[#D4AF6A] focus:outline-none font-body text-xs text-[#FAF5EE] placeholder-[#EADFD7]/35 resize-none transition-all"
+                      className="w-full text-center px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 focus:bg-[#1A0308] focus:border-[#D4AF6A] focus:outline-none font-body text-base sm:text-xs text-[#FAF5EE] placeholder-[#EADFD7]/35 resize-none transition-all"
                     />
                   </div>
 

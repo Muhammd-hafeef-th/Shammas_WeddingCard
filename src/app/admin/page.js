@@ -150,7 +150,7 @@ export default function AdminPage() {
                     value={email}
                     onChange={(e) => setEmail(e.target.value)}
                     placeholder="shammas@gmail.com"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 text-sm text-[#FAF5EE] outline-none focus:border-[#D4AF6A]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 text-base sm:text-sm text-[#FAF5EE] outline-none focus:border-[#D4AF6A]"
                   />
                 </div>
                 <div>
@@ -163,7 +163,7 @@ export default function AdminPage() {
                     value={password}
                     onChange={(e) => setPassword(e.target.value)}
                     placeholder="Enter password"
-                    className="w-full px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 text-sm text-[#FAF5EE] outline-none focus:border-[#D4AF6A]"
+                    className="w-full px-4 py-3 rounded-xl border border-[#D4AF6A]/35 bg-[#1A0308]/60 text-base sm:text-sm text-[#FAF5EE] outline-none focus:border-[#D4AF6A]"
                   />
                 </div>
 

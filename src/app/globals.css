@@ -195,3 +195,22 @@ body {
   outline: 1.5px solid var(--accent);
   outline-offset: 2px;
 }
+
+/* Prevent iOS/Android auto-zoom on form inputs (<16px triggers zoom) */
+@media screen and (max-width: 767px) {
+  input,
+  textarea,
+  select {
+    font-size: 16px !important;
+  }
+}
+
+/* Keep dark burgundy styling on browser autofill */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #23050b inset !important;
+  -webkit-text-fill-color: #faf5ee !important;
+  transition: background-color 5000s ease-in-out 0s;
+}
