@@ -70,13 +70,15 @@ export default function FooterSection({ data }) {
 
         {/* 3. Signature Couple Names */}
         <motion.h2
-          className="font-script text-[#FAF5EE] text-4xl sm:text-5xl font-normal leading-snug tracking-wide my-2"
+          className="font-script text-[#FAF5EE] text-3xl sm:text-4xl font-normal leading-tight tracking-wide my-2 flex flex-col items-center"
           initial={{ opacity: 0, scale: 0.96 }}
           whileInView={{ opacity: 1, scale: 1 }}
           viewport={{ once: true }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          {groomName} &amp; {brideName}
+          <span>{groomName}</span>
+          <span className="text-[#D4AF6A] text-xl sm:text-2xl my-0.5 leading-none">&amp;</span>
+          <span>{brideName}</span>
         </motion.h2>
 
         {/* 4. Wedding Metadata Line */}
