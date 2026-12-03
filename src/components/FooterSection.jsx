@@ -7,7 +7,7 @@ export default function FooterSection({ data }) {
   const { groom, bride } = data || {};
   const [copied, setCopied] = useState(false);
 
-  const groomName = groom?.fullName || 'Shammas';
+  const groomName = groom?.fullName || 'Shammas K';
   const brideName = bride?.fullName || 'Nafiya Fidha';
 
   const handleShare = async () => {

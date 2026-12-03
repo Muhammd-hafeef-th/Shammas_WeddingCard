@@ -70,7 +70,7 @@ export default function FamilySection({ data }) {
             </span>
 
             <h3 className="font-heading text-[#FAF5EE] text-2xl sm:text-3xl font-normal tracking-wide">
-              {groom?.fullName || 'Shammas'}
+              {groom?.fullName || 'Shammas K'}
             </h3>
 
             <p className="font-script text-[#D4AF6A] text-xl sm:text-2xl italic mt-1 mb-2">

@@ -123,7 +123,7 @@ function BotanicalCorner({ className = '' }) {
 }
 
 export default function HeroSection({ data }) {
-  const groomName = data?.groom?.fullName || 'Shammas';
+  const groomName = data?.groom?.fullName || 'Shammas K';
   const brideName = data?.bride?.fullName || 'Nafiya Fidha';
 
   return (

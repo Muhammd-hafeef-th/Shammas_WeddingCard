@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 export default function WishesSection({ data }) {
-  const groom = data?.groom?.firstName || 'Shammas';
+  const groom = data?.groom?.firstName || 'Shammas K';
   const bride = data?.bride?.firstName || 'Nafiya';
 
   const [wishes, setWishes] = useState([]);

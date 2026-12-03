@@ -1,7 +1,7 @@
 const weddingData = {
   groom: {
-    firstName: 'Shammas',
-    fullName: 'Shammas',
+    firstName: 'Shammas K',
+    fullName: 'Shammas K',
   },
   bride: {
     firstName: 'Nafiya',
@@ -36,11 +36,11 @@ const weddingData = {
   family: {
     groom: {
       parents: 'Shamsudheen CV & Haneefath K',
-      paternalGrandparents: 'Muhammed (late) & Khalima (late)',
-      maternalGrandparents: 'Abdullah (late) & Khalima',
+      paternalGrandparents: 'Muhammed (late) & Kunhalima (late)',
+      maternalGrandparents: 'Abdullah (late) & Kunhalima',
       siblings: ['Shaziya', 'Sahada'],
       brotherInLaw: 'Anwar Ali',
-      nephew: 'Emir Either',
+      nephew: 'Emir Eithar',
       mapUrl: 'https://maps.app.goo.gl/rmLL8QdRZGZ5P27A7',
     },
     bride: {
@@ -54,7 +54,7 @@ const weddingData = {
   },
   compliments: {
     message: 'With Best Compliments & Warmest Blessings',
-    names: 'Anwar Ali, Fazil K, Emir Either & Beloved Family',
+    names: 'Anwar Ali, Fazil K, Emir Eithar & Beloved Family',
   },
 };
 

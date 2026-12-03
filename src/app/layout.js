@@ -1,10 +1,10 @@
 import './globals.css';
 
 export const metadata = {
-  title: 'Shammas & Nafiya Fidha — Wedding Invitation',
+  title: 'Shammas K & Nafiya Fidha — Wedding Invitation',
   description:
-    'Together with their families, Shammas & Nafiya Fidha joyfully invite you to celebrate their wedding on January 9 & 10, 2027.',
-  keywords: ['wedding', 'invitation', 'Shammas', 'Nafiya Fidha', 'Nikah', '2027'],
+    'Together with their families, Shammas K & Nafiya Fidha joyfully invite you to celebrate their wedding on January 9 & 10, 2027.',
+  keywords: ['wedding', 'invitation', 'Shammas K', 'Nafiya Fidha', 'Nikah', '2027'],
   icons: {
     icon: [
       { url: '/icon.png', type: 'image/png' },
@@ -14,8 +14,8 @@ export const metadata = {
     apple: '/icon.png',
   },
   openGraph: {
-    title: 'Shammas & Nafiya Fidha — Wedding Invitation',
-    description: 'You are cordially invited to celebrate the wedding of Shammas & Nafiya Fidha on January 9 & 10, 2027.',
+    title: 'Shammas K & Nafiya Fidha — Wedding Invitation',
+    description: 'You are cordially invited to celebrate the wedding of Shammas K & Nafiya Fidha on January 9 & 10, 2027.',
     type: 'website',
   },
 };
