@@ -48,13 +48,13 @@ const weddingData = {
       paternalGrandparents: 'Muhammed (late) & Rahmath',
       maternalGrandparents: 'Kunjimuhammed & Kadeeja',
       siblings: ['Mufeeda', 'Fathima'],
-      brotherInLaw: 'Fazil K',
+      brotherInLaw: 'Fasil K',
       mapUrl: 'https://maps.app.goo.gl/AQNT3Gci6GFrvp8V7',
     },
   },
   compliments: {
     message: 'With Best Compliments & Warmest Blessings',
-    names: 'Anwar Ali, Fazil K, Emir Eithar & Beloved Family',
+    names: 'Anwar Ali, Fasil K, Emir Eithar & Beloved Family',
   },
 };
 
